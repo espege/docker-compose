@@ -1,7 +1,7 @@
 services:
   automaticrippingmachine:
     container_name: automaticrippingmachine
-    image: automaticrippingmachine/automatic-ripping-machine:latest@sha256:2e0cac76b4a1ed0dd3b633f6cbfef1e817146ba323c8e2d16c7e940a59d277ee
+    image: automaticrippingmachine/automatic-ripping-machine:latest@sha256:06e90c9742c4a311068d90c673b712d47249d521e5e5741064d853730f8e3831
     restart: always
     privileged: true # Should run privileged as per documentation
     ports:

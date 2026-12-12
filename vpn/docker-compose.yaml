@@ -13,6 +13,7 @@ services:
       OPENVPN_USER: ${openvpn_user}
       OPENVPN_PASSWORD: ${openvpn_password}
       SERVER_COUNTRIES: ${server_countries}
+      DNS_UPSTREAM_RESOLVER_TYPE: doh
       VPN_TYPE: openvpn
       TZ: ${TZ}
     ports:
@@ -40,7 +41,7 @@ services:
     tty: true
     labels:
       - traefik.enable=true
-      - traefik.http.routers.torrent.rule=Host(`torrent.${public_domain_name}`) || Host(`torrent.${local_domain_name}`)
+      - traefik.http.routers.torrent.rule=Host(`torrent.${public_domain_name}`)
       - traefik.http.services.torrent.loadbalancer.server.port=8080
       - traefik.http.routers.torrent.entrypoints=websecure
       - traefik.http.routers.torrent.tls=true
@@ -74,7 +75,7 @@ services:
     container_name: jackett
     labels:
       - traefik.enable=true
-      - traefik.http.routers.jackett.rule=Host(`jackett.${public_domain_name}`) || Host(`jackett.${local_domain_name}`)
+      - traefik.http.routers.jackett.rule=Host(`jackett.${public_domain_name}`)
       - traefik.http.services.jackett.loadbalancer.server.port=9117
       - traefik.http.routers.jackett.entrypoints=websecure
       - traefik.http.routers.jackett.tls=true

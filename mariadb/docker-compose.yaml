@@ -22,7 +22,7 @@ services:
       MARIADB_AUTO_UPGRADE: ${mariadb_auto_upgrade}
 
   adminer:
-    image: library/adminer:latest@sha256:cb8e97bff72b58e911743a0609075446bc0881fb7eca79137d8bc73736840a2b
+    image: library/adminer:latest@sha256:ca19a3992ca910769482874ddea3420da330232d29b36586ee3a78e0766dbfa5
     networks:
       - mariadb
     restart: always

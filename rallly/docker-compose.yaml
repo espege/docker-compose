@@ -5,7 +5,7 @@ services:
   # is set in .env, in which case Traefik is skipped and `web` is published
   # on a host port so an external reverse proxy can route to it.
   traefik:
-    image: traefik:v3@sha256:00c9734983e74ae35a1fc18eaee9e9da13f3dde95c4e45b3b8c3b60e0dbd2d17
+    image: traefik:v3@sha256:dfa0119fead67882b18e8395ddd0087434c2a7a4bd09352c5bc363072d4075ba
     restart: always
     profiles: ["bundled-proxy"]
     command:

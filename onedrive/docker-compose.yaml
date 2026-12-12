@@ -1,7 +1,7 @@
 services:
   onedrive:
     container_name: onedrive
-    image: driveone/onedrive:edge@sha256:092cda6234e196e9f2aa01744692a9708614f3a760e666642797d196e564dbb4
+    image: driveone/onedrive:edge@sha256:ff90636a043267aa5912d1406784d04ab22307cd458a1dfbaa00832e8c9e3249
     restart: unless-stopped
     environment: # https://github.com/abraunegg/onedrive/blob/master/docs/docker.md
       TZ: ${TZ}

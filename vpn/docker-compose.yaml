@@ -1,7 +1,7 @@
 services:
   vpn:
     container_name: GlueTun-Nord
-    image: qmcgaw/gluetun:latest@sha256:ebc2f52f2a7bd31fa48f37fb68be2bd56718280171e1a6b6393f1fb168afef5c
+    image: qmcgaw/gluetun:latest@sha256:628a6ac068fc7b92a3c847263a22eaec5bbac5dd28fa16b1d07bfeb707842118
     networks:
       - nordvpn
     cap_add:
@@ -71,7 +71,7 @@ services:
 
   jackett:
     network_mode: container:GlueTun-Nord
-    image: lscr.io/linuxserver/jackett:latest@sha256:e17d7d6f6b49e88eaa7fa059b3245d324aefacadd44ae9dcdad83c7f3f5ab94e
+    image: lscr.io/linuxserver/jackett:latest@sha256:11d754e4f0ef311d69f5c9ace212a5762426307f2942445f70f32fa77d0b92eb
     container_name: jackett
     labels:
       - traefik.enable=true

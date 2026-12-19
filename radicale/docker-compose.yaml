@@ -3,7 +3,7 @@
 
 services:
   radicale:
-    image: tomsquest/docker-radicale@sha256:d1cdd714ec2153f73451baee5c7a1274a68fa40b5f5bde6ce2b14582105aab91
+    image: tomsquest/docker-radicale@sha256:0e24d2d12e622e4c13d456b7f0d1420970244a1d1d77c5df87f0d80e82550138
     container_name: radicale
     init: true
     deploy:

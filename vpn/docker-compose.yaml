@@ -13,7 +13,6 @@ services:
       OPENVPN_USER: ${openvpn_user}
       OPENVPN_PASSWORD: ${openvpn_password}
       SERVER_COUNTRIES: ${server_countries}
-      DNS_UPSTREAM_RESOLVER_TYPE: doh
       VPN_TYPE: openvpn
       TZ: ${TZ}
     ports:
@@ -60,9 +59,10 @@ services:
       - type: bind
         source: /qbittorrent-staging/torrents
         target: /incomplete_torrents
-      - /${zfs_pool_name}/Videos/TV:/media/tv
-      - /${zfs_pool_name}/Videos/Films:/media/movies
       - /${zfs_pool_name}/Musique:/media/Music
+      - /${zfs_pool_name}/Videos/Films:/media/movies
+      - /${zfs_pool_name}/Videos/Movies:/media/movies2
+      - /${zfs_pool_name}/Videos/TV:/media/tv
     depends_on:
       vpn:
         condition: service_healthy
